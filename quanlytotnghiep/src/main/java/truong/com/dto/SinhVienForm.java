@@ -26,13 +26,13 @@ public class SinhVienForm {
 
 	private String heTN;
 
-	@DateTimeFormat(pattern = "dd/MM/yyyy")
+	@DateTimeFormat(pattern = "yyyy-MM-dd")
 	private Date ngayTN;
 
 	private String loaiTN;
 
 	// ==================== THÔNG TIN CÔNG VIỆC (TÙY CHỌN) ====================
-	@DateTimeFormat(pattern = "dd/MM/yyyy")
+	@DateTimeFormat(pattern = "yyyy-MM-dd")
 	private Date ngayVaoCongTy;
 
 	private String maNganhCongViec;

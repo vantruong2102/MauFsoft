@@ -57,7 +57,7 @@ button {
 	</div>
 
 	<c:if test="${not empty dsSinhVien}">
-		<h3>Kết quả tìm kiếm (${dsSinhVien.size()} sinh viên)</h3>
+		<h3>Danh sách các sinh viên (${dsSinhVien.size()} sinh viên)</h3>
 		<table>
 			<tr>
 				<th>So CMND</th>
